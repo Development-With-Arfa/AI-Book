@@ -1,55 +1,35 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Physical AI & Humanoid Robotics Textbook Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Educational Excellence
+All textbook content must be technically accurate, pedagogically sound, and accessible to students with varying backgrounds. Content must include clear explanations, practical examples, and hands-on exercises that build understanding progressively from fundamental concepts to advanced applications.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Modular Architecture
+The textbook system must be built with modular, reusable components that can be independently developed, tested, and deployed. Each chapter and section should be self-contained while maintaining consistency with the overall educational narrative and technical framework.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Test-First Development (NON-NEGOTIABLE)
+All features and content must follow test-driven development: acceptance criteria defined → tests written and validated → tests fail → implementation → tests pass → refactoring. This ensures quality, maintainability, and correctness of both educational content and technical implementations.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. RAG System Integration
+The textbook must include a fully functional Retrieval-Augmented Generation (RAG) chatbot that uses FastAPI, Qdrant Cloud, Neon Serverless Postgres, and OpenAI ChatKit/Agents SDK. The RAG system must answer questions using ONLY user-selected text from the textbook, ensuring accuracy and traceability.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Production-Ready Code
+All implementations must be secure, maintainable, performant, and suitable for production deployment. Code must include proper error handling, logging, monitoring, and follow security best practices. Documentation must be comprehensive and up-to-date.
 
-### [PRINCIPLE_6_NAME]
+### VI. Accessibility & Internationalization
+The textbook system must support multiple languages with a focus on Urdu translation capabilities. The UI must be accessible to users with disabilities and support various learning preferences and technical backgrounds.
 
+## Technology Stack Requirements
 
-[PRINCIPLE__DESCRIPTION]
+The project must use Docusaurus for the textbook platform, FastAPI for backend services, Qdrant Cloud for vector storage, Neon Serverless Postgres for relational data, and OpenAI ChatKit/Agents SDK for AI capabilities. Optional features may include Claude Code Subagents, Claude Code Skills, better-auth for authentication, and personalized content delivery.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All code changes must pass automated tests, code reviews, and security scans before merging. Features must be developed in dedicated branches following GitFlow methodology. Documentation must be updated with each feature. Deployment to GitHub Pages must be automated via CI/CD pipelines.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all development decisions for the Physical AI & Humanoid Robotics textbook project. All PRs and reviews must verify compliance with these principles. Any amendments to this constitution must be documented, approved by project stakeholders, and include a migration plan for existing codebase.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-07 | **Last Amended**: 2025-12-07

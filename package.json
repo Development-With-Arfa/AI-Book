@@ -1,0 +1,30 @@
+{
+  "name": "physical-ai-textbook",
+  "version": "1.0.0",
+  "description": "A comprehensive textbook for teaching Physical AI and Humanoid Robotics with integrated AI-powered features",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
+    "frontend": "cd src/frontend/docusaurus && npm start",
+    "backend": "cd src/backend && uvicorn api.main:app --reload",
+    "frontend:build": "cd src/frontend/docusaurus && npm run build",
+    "frontend:serve": "cd src/frontend/docusaurus && npm run serve",
+    "install:frontend": "cd src/frontend/docusaurus && npm install",
+    "install:backend": "cd src/backend && pip install -r requirements.txt",
+    "install:all": "npm run install:frontend && npm run install:backend"
+  },
+  "keywords": [
+    "docusaurus",
+    "fastapi",
+    "physical-ai",
+    "humanoid-robotics",
+    "textbook",
+    "rag",
+    "openai"
+  ],
+  "author": "Physical AI Textbook Project",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
